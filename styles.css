@@ -766,3 +766,38 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .stop-photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .stop-photo-pair .stop-photo img { aspect-ratio: 3 / 4; max-height: 320px; }
+
+/* ---------- Route map, desktop: a compact grid instead of a long zig-zag ---------- */
+@media (min-width: 941px) {
+  .network-route {
+    max-width: none; padding: 18px 0 0;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 52px 32px;
+  }
+  .network-route::before { display: none; }
+  .stop, .stop:nth-child(even) { width: auto; margin-left: 0; padding: 0; display: flex; }
+  /* Dashed route linking each stop to the next one in its row */
+  .stop:not(:nth-child(3n)):not(:last-child)::after {
+    content: ""; position: absolute; top: 8px; left: 100%; width: 32px;
+    border-top: 3px dashed var(--orange); opacity: .45;
+  }
+  .stop-pin, .stop:nth-child(even) .stop-pin {
+    top: -16px; left: -14px; right: auto; width: 40px; height: 40px; font-size: 1.35rem;
+  }
+  .stop-card { display: flex; flex-direction: column; width: 100%; padding: 22px 22px 20px; }
+  .stop-card::before, .stop:nth-child(even) .stop-card::before { left: auto; right: 28px; transform: rotate(2.5deg); }
+  .stop-head { margin-bottom: 8px; padding-left: 18px; }
+  .stop-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
+  .stop-card p { font-size: 14.5px; line-height: 1.55; }
+  .stop-photo { margin-top: 14px; }
+  .stop-photo img { aspect-ratio: 4 / 3; max-height: none; object-position: center 40%; }
+  .stop-photo-pair .stop-photo { margin-top: 10px; }
+  .stop-photo-pair .stop-photo img { aspect-ratio: 3 / 4; max-height: none; }
+  /* A main photo with a pair under it: crop all three flatter so the card stays short */
+  .stop-card > .stop-photo:has(+ .stop-photo-pair) img { aspect-ratio: 16 / 9; object-position: center 35%; }
+  .stop-photo + .stop-photo-pair .stop-photo img { aspect-ratio: 4 / 3; }
+  /* Stats sit on the bottom edge so cards in a row line up */
+  .stop-stats { margin-top: auto; padding-top: 12px; }
+  .stop-card > :nth-last-child(2) { margin-bottom: 16px; }
+  .stop-stats strong { font-size: 1.1rem; }
+  .route-next { margin-top: 44px; }
+}
