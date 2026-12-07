@@ -801,3 +801,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .stop-stats strong { font-size: 1.1rem; }
   .route-next { margin-top: 44px; }
 }
+@media (min-width: 941px) {
+  /* Landscape photos keep their full width instead of a 4:3 crop */
+  .stop-photo-wide img { aspect-ratio: 16 / 9; object-position: center; }
+}
