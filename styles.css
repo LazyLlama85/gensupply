@@ -764,3 +764,5 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   max-height: 420px; object-fit: cover;
   border-radius: 10px; border: 1.5px solid var(--line);
 }
+.stop-photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stop-photo-pair .stop-photo img { aspect-ratio: 3 / 4; max-height: 320px; }
