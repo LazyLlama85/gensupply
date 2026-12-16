@@ -318,6 +318,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* ---------- Impact / stats (chalkboard) ---------- */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 56px; }
 .stats-duo { grid-template-columns: repeat(2, 1fr); max-width: 720px; margin-inline: auto; }
+.stats.stats-trio { grid-template-columns: repeat(3, 1fr); }
 .stat {
   text-align: center; padding: 32px 18px; border-radius: var(--radius-hand);
   background: rgba(255,255,255,.05); border: 1.5px dashed rgba(255,255,255,.22);
@@ -804,4 +805,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 941px) {
   /* Landscape photos keep their full width instead of a 4:3 crop */
   .stop-photo-wide img { aspect-ratio: 16 / 9; object-position: center; }
+}
+
+@media (max-width: 720px) {
+  /* Three stats don't split evenly into two columns: stack them */
+  .stats.stats-trio { grid-template-columns: 1fr; }
 }
