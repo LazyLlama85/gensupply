@@ -87,6 +87,27 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-outline:hover { background: var(--navy); color: #fff; transform: translateY(-1px); box-shadow: 0 4px 0 var(--navy-ink); }
 .btn-outline:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--navy); }
 .btn-block { width: 100%; }
+/* Hero link to the impact report PDF: louder than the regular buttons on purpose */
+.btn-report {
+  gap: 12px; margin-bottom: 20px; padding: 16px 22px; font-size: 17px;
+  background: linear-gradient(135deg, #f28a24, var(--orange) 55%, var(--orange-dk));
+  color: #fff; border-color: var(--orange-dk); box-shadow: 0 4px 0 #9c500a, 0 10px 24px rgba(224, 122, 31, .35);
+  animation: report-nudge 3.2s ease-in-out 1.2s infinite;
+}
+.btn-report:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 6px 0 #9c500a, 0 14px 28px rgba(224, 122, 31, .45); animation-play-state: paused; }
+.btn-report:active { transform: translateY(2px); box-shadow: 0 1px 0 #9c500a; }
+.btn-report-tag {
+  background: #fff; color: var(--orange-dk); border-radius: 999px; padding: 4px 9px;
+  font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+}
+.btn-report-arrow { font-size: 20px; transition: transform .15s ease; }
+.btn-report:hover .btn-report-arrow { transform: translateX(4px); }
+@keyframes report-nudge {
+  0%, 82%, 100% { transform: translateY(0) rotate(0); }
+  86% { transform: translateY(-2px) rotate(-1deg); }
+  90% { transform: translateY(-2px) rotate(1deg); }
+  94% { transform: translateY(0) rotate(0); }
+}
 
 /* ---------- Status chips (sticker-style) ---------- */
 .chip {
