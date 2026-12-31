@@ -109,16 +109,16 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   94% { transform: translateY(0) rotate(0); }
 }
 
-/* ---------- Status chips (sticker-style) ---------- */
-.chip {
-  display: inline-block; font-size: 12.5px; font-weight: 800; letter-spacing: .05em;
-  text-transform: uppercase; color: var(--muted); background: var(--paper-2);
-  border: 1.5px solid var(--line);
-  padding: 4px 12px; border-radius: 999px;
+/* ---------- Status labels: plain small caps text, no pill ---------- */
+.status {
+  display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted); line-height: 1.2;
 }
-.chip-live { color: var(--green); background: var(--green-soft); border-color: #bcd9c2; }
-.chip-soon { color: var(--orange-dk); background: var(--orange-soft); border-color: #edc79a; }
-.chip-done { color: var(--navy); background: var(--navy-soft); border-color: #bcd0e3; }
+.status-live { color: var(--green); }
+.status-soon { color: var(--orange-dk); }
+.status-done { color: var(--navy); }
+/* On timeline cards the status sits beside the handwritten role, split by a dashed rule */
+.stop-head .status { padding-right: 12px; border-right: 1.5px dashed var(--line); }
 
 /* ============================================================
    EVENT BANNER
@@ -261,24 +261,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .hero-figure img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 
-/* ---------- Ticker (paper banner strip) ---------- */
-.ticker {
-  overflow: hidden; background: var(--paper-2);
-  border-top: 2px dashed var(--line); border-bottom: 2px dashed var(--line);
-  padding: 12px 0;
-}
-.ticker-track {
-  display: flex; align-items: center; gap: 40px; width: max-content;
-  animation: ticker 36s linear infinite;
-}
-.ticker-track span {
-  font-family: var(--hand); font-size: 1.45rem; font-weight: 400;
-  color: var(--navy); white-space: nowrap;
-}
-.ticker-track .tick-dot { color: var(--orange); font-size: 1rem; }
-@keyframes ticker { to { transform: translateX(-50%); } }
-.ticker:hover .ticker-track { animation-play-state: paused; }
-
 /* ---------- Scroll reveal ---------- */
 .reveal { opacity: 0; transition: opacity .7s ease, transform .7s ease; }
 .reveal-up { transform: translateY(20px); }
@@ -310,10 +292,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .feature { padding-top: 8px; }
 .feature-icon {
   width: 54px; height: 54px; border-radius: var(--radius-hand); display: grid; place-items: center;
-  background: var(--orange-soft); color: var(--orange-dk); margin-bottom: 18px;
-  border: 1.5px solid #edc79a; transform: rotate(-2deg);
+  margin-bottom: 16px;
 }
-.feature-icon svg { width: 27px; height: 27px; }
+.feature-icon img { width: 54px; height: 54px; display: block; }
 .feature h3 { font-size: 1.3rem; margin-bottom: 10px; }
 .feature p { color: var(--muted); }
 
