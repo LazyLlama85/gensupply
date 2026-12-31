@@ -1,7 +1,7 @@
 /* ============================================================
    Generation Supply — stylesheet
    Palette from the logo: navy + warm orange on kraft paper.
-   Fraunces (headings) · Nunito Sans (body) · Caveat (handwritten).
+   Fraunces (headings) · Nunito Sans (body) · Gochi Hand (handwritten).
    ============================================================ */
 
 :root {
@@ -30,7 +30,7 @@
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --hand: "Caveat", "Segoe Print", cursive;
+  --hand: "Gochi Hand", "Segoe Print", cursive;
 }
 
 /* ---------- Reset ---------- */
@@ -144,7 +144,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* The countdown reads as a hand-written note, not another status chip */
 .promo-when {
   flex: none;
-  font-family: var(--hand); font-size: 1.28rem; font-weight: 700;
+  font-family: var(--hand); font-size: 1.28rem; font-weight: 400;
   color: #ffc689; line-height: 1;
   padding-right: 14px; border-right: 1.5px dashed rgba(243, 236, 224, .32);
 }
@@ -214,7 +214,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   color: var(--muted); margin-bottom: 20px;
 }
 .sticker {
-  display: inline-block; font-family: var(--hand); font-size: 1.35rem; font-weight: 700;
+  display: inline-block; font-family: var(--hand); font-size: 1.35rem; font-weight: 400;
   text-transform: none; letter-spacing: 0;
   color: #fff; background: var(--navy); padding: 2px 16px 4px;
   border-radius: var(--radius-hand); transform: rotate(-2deg);
@@ -272,7 +272,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   animation: ticker 36s linear infinite;
 }
 .ticker-track span {
-  font-family: var(--hand); font-size: 1.45rem; font-weight: 600;
+  font-family: var(--hand); font-size: 1.45rem; font-weight: 400;
   color: var(--navy); white-space: nowrap;
 }
 .ticker-track .tick-dot { color: var(--orange); font-size: 1rem; }
@@ -296,7 +296,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .section-head { max-width: 760px; margin-bottom: 56px; }
 .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
 .kicker {
-  font-family: var(--hand); font-size: 1.55rem; font-weight: 700; line-height: 1;
+  font-family: var(--hand); font-size: 1.55rem; font-weight: 400; line-height: 1;
   color: var(--orange-dk); margin-bottom: 12px; transform: rotate(-1deg); transform-origin: left bottom;
 }
 .section-head.center .kicker { transform: rotate(-1deg) translateX(0); transform-origin: center; }
@@ -328,7 +328,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .step-num {
   display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50% 46% 52% 48% / 48% 52% 46% 50%;
-  background: var(--navy); color: #fff; font-family: var(--hand); font-weight: 700; font-size: 1.5rem;
+  background: var(--navy); color: #fff; font-family: var(--hand); font-weight: 400; font-size: 1.5rem;
   margin-bottom: 20px; transform: rotate(-3deg);
 }
 .step h3 { font-size: 1.35rem; margin-bottom: 10px; }
@@ -380,7 +380,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .ledger-title { font-family: var(--serif); font-weight: 700; font-size: 1.2rem; margin-bottom: 18px; }
 .ledger-date {
-  display: block; font-family: var(--hand); font-weight: 600; font-size: 1.2rem;
+  display: block; font-family: var(--hand); font-weight: 400; font-size: 1.2rem;
   color: var(--orange-dk); margin-top: 2px;
 }
 .ledger-rows li {
@@ -450,7 +450,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.5rem); line-height: 1.45;
   color: var(--ink); font-weight: 500; font-style: italic;
 }
-.testimonial footer { margin-top: 18px; font-family: var(--hand); font-size: 1.35rem; font-weight: 600; color: var(--orange-dk); }
+.testimonial footer { margin-top: 18px; font-family: var(--hand); font-size: 1.35rem; font-weight: 400; color: var(--orange-dk); }
 
 /* ---------- Programs ---------- */
 .program-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
@@ -480,7 +480,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: grid; place-items: center; width: 44px; height: 44px;
   border-radius: 50% 46% 52% 48% / 48% 52% 46% 50%;
   background: var(--navy); color: #fff;
-  font-family: var(--hand); font-weight: 700; font-size: 1.5rem;
+  font-family: var(--hand); font-weight: 400; font-size: 1.5rem;
   border: 3px solid var(--paper-2); box-shadow: var(--shadow);
   transform: rotate(-4deg);
 }
@@ -503,7 +503,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .stop:nth-child(even) .stop-card::before { left: auto; right: 32px; transform: rotate(2.5deg); }
 
 .stop-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.network-role { font-family: var(--hand); font-weight: 600; font-size: 1.25rem; color: var(--orange-dk); line-height: 1.1; }
+.network-role { font-family: var(--hand); font-weight: 400; font-size: 1.25rem; color: var(--orange-dk); line-height: 1.1; }
 .stop-card h3 { font-size: 1.3rem; margin-bottom: 8px; }
 .stop-card p { color: var(--muted); font-size: 15.5px; }
 
@@ -521,7 +521,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .route-next {
   text-align: center; margin-top: 40px;
-  font-family: var(--hand); font-weight: 600; font-size: 1.5rem; color: var(--ink);
+  font-family: var(--hand); font-weight: 400; font-size: 1.5rem; color: var(--ink);
 }
 .route-next a { color: var(--orange-dk); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .route-next a:hover { color: var(--navy); }
@@ -545,7 +545,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* ---------- Partners ---------- */
 .partners { margin-top: 68px; padding-top: 48px; border-top: 2px dashed var(--line); text-align: center; }
 .partners-title {
-  font-family: var(--hand); font-size: 1.5rem; font-weight: 700; color: var(--orange-dk);
+  font-family: var(--hand); font-size: 1.5rem; font-weight: 400; color: var(--orange-dk);
   margin-bottom: 30px; transform: rotate(-1deg);
 }
 .partners-logos { display: flex; justify-content: center; flex-wrap: wrap; gap: 48px; }
@@ -582,7 +582,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .insta-card:hover { transform: rotate(0deg) translateY(-4px); box-shadow: var(--shadow-lift); color: var(--ink); }
 .insta-num { font-family: var(--serif); font-weight: 700; font-size: 1.9rem; color: var(--orange-soft); -webkit-text-stroke: 1.2px var(--orange-dk); line-height: 1; }
 .insta-tag { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: var(--orange-dk); margin-top: 10px; }
-.insta-title { font-family: var(--hand); font-weight: 600; font-size: 1.35rem; line-height: 1.2; }
+.insta-title { font-family: var(--hand); font-weight: 400; font-size: 1.35rem; line-height: 1.2; }
 
 /* ---------- Get involved ---------- */
 .involve-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
